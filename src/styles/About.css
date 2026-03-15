@@ -1,0 +1,48 @@
+.about-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.about-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.about-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #334155;
+  margin-bottom: 15px;
+}
+
+.about-text span {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.about-card {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.about-card h3 {
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.about-card ul {
+  padding-left: 20px;
+}
+
+.about-card li {
+  margin-bottom: 8px;
+  color: #475569;
+}
